@@ -1,0 +1,3 @@
+timestamp_utc,provider,mode,latency_ms,status
+2026-12-20T10:21:09+00:00,mock,mock,0.0,ok
+2026-12-20T10:21:17+00:00,mock,mock,0.0,ok

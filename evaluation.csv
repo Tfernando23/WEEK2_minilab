@@ -1,0 +1,9 @@
+Test,Expected behavior,Actual behavior
+T01,Unknown provider and blank or oversized prompts are rejected.,"PASS: 7 checks run, 0 failed"
+T02,Two separate histories remain isolated and capped at five turns.,"PASS: 4 checks run, 0 failed"
+T03,"A simulated provider failure is visible, and all credentials remain outside source.","PASS: 6 checks run, 0 failed"
+T04,Missing credentials produce a clear local error before any network call.,"PASS: 4 checks run, 0 failed"
+T05,Three chunks combine; an interrupted stream keeps the partial text.,"PASS: 3 checks run, 0 failed"
+T06,Only the valid tool call is dispatched.,"PASS: 4 checks run, 0 failed"
+T07,"401, 429 and 503 map to different actions.","PASS: 4 checks run, 0 failed"
+T08,Usage estimate is correct; report holds no prompt or key.,"PASS: 2 checks run, 0 failed"
